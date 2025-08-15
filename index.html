@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu App</title>
+    
+    <!-- Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Cor da barra no Android -->
+    <meta name="theme-color" content="#000000">
+
+    <!-- Ícone padrão -->
+    <link rel="icon" sizes="192x192" href="icon-192.png">
+
+    <!-- Registrar o Service Worker -->
+    <script>
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker.register("service-worker.js");
+        }
+    </script>
+</head>
+<body style="margin:0; padding:0;">
+    <iframe 
+        src="https://escola.silvanoformentin.com.br/" 
+        style="width:100vw; height:100vh; border:none;"
+    ></iframe>
+</body>
+</html>
