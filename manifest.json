@@ -1,7 +1,7 @@
 {
-    "name": "Meu Site como App",
-    "short_name": "MeuApp",
-    "start_url": "./index.html",
+    "name": "Escola Silvano Formentin",
+    "short_name": "Escola",
+    "start_url": "https://escola.silvanoformentin.com.br",
     "display": "standalone",
     "background_color": "#ffffff",
     "theme_color": "#000000",
@@ -19,3 +19,4 @@
         }
     ]
 }
+
